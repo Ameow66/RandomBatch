@@ -1,0 +1,10 @@
+name = "SignalDiffusion"
+defaultTargets = ["SignalDiffusion"]
+packagesDir = "../RBM_MeanField/.lake/packages"
+
+[[require]]
+name = "lean-demo"
+path = "../RBM_MeanField"
+
+[[lean_lib]]
+name = "SignalDiffusion"
